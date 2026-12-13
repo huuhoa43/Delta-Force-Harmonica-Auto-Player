@@ -122,14 +122,17 @@ impl HarmonicaApp {
         let banner_tex = load_banner_texture(&cc.egui_ctx);
         let config_path = AppConfig::find_config_path();
         let (config, toast) = match AppConfig::load_or_create(&config_path) {
-            Ok((c, created)) => (
-                c,
-                if created {
-                    Some("Đã tự tạo config.json mặc định (3 bài hát)".into())
-                } else {
-                    None
-                },
-            ),
+            Ok((c, created)) => {
+                let song_count = c.songs.len();
+                (
+                    c,
+                    if created {
+                        Some(format!("Đã tự tạo config.json mặc định ({song_count} bài hát)"))
+                    } else {
+                        None
+                    },
+                )
+            }
             Err(err) => (AppConfig::default(), Some(format!("Default config ({err})"))),
         };
 
