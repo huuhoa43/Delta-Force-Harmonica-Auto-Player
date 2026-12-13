@@ -1,6 +1,6 @@
 ========================================================================
 [EN] AI SONG CONVERSION PROMPT — DELTA FORCE HARMONICA AUTO PLAYER (v1.1)
-Credit: huuhoa43 | Repo: https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player
+Credit: huuhoa43 | Repo: https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player
 (Vietnamese version below / Bản Tiếng Việt ở phía dưới)
 ========================================================================
 
@@ -74,7 +74,7 @@ OUTPUT FORMAT
 
 ========================================================================
 [VI] PROMPT CHUYỂN NHẠC SANG JSON — DELTA FORCE HARMONICA AUTO PLAYER (v1.1)
-Credit: huuhoa43 | Repo: https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player
+Credit: huuhoa43 | Repo: https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player
 ========================================================================
 
 Bạn là trợ lý chuyển bản nhạc sang danh sách event JSON cho chương trình

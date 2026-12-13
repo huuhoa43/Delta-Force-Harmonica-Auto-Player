@@ -15,7 +15,7 @@ This tool runs locally on Windows and simulates keyboard/mouse input (`pydirecti
 
 If you find a security issue, unsafe behavior, or unexpected file/process handling:
 - Open a GitHub **Issue** with clear reproduction steps if it is a general bug or documentation issue.
-- For sensitive security concerns, contact the maintainer directly via GitHub (`huuhoa44`) before publishing exploit details so the issue can be reviewed and addressed first.
+- For sensitive security concerns, contact the maintainer directly via GitHub (`huuhoa43`) before publishing exploit details so the issue can be reviewed and addressed first.
 
 ---
 

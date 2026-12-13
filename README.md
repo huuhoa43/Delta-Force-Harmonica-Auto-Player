@@ -4,12 +4,12 @@
 
 **Zero-drift MIDI harmonica macro for *Delta Force* — smooth mouse-modifier holding, ~10 ms `Alt+Tab` safety cutoff, live `config.json` hot-reload, and 1-second `.mid` drag-and-drop import.**
 
-[![Latest Release](https://img.shields.io/github/v/release/huuhoa44/Delta-Force-Harmonica-Auto-Player?style=for-the-badge&label=Latest%20Release&color=2ea44f&cacheSeconds=60)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)
-[![Download ZIP](https://img.shields.io/badge/Download-Windows%20ZIP%20%2F%20EXE-0078D6?style=for-the-badge&logo=windows)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/huuhoa43/Delta-Force-Harmonica-Auto-Player?style=for-the-badge&label=Latest%20Release&color=2ea44f&cacheSeconds=60)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)
+[![Download ZIP](https://img.shields.io/badge/Download-Windows%20ZIP%20%2F%20EXE-0078D6?style=for-the-badge&logo=windows)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](DeltaForceHarmonica.py)
-[![Author](https://img.shields.io/badge/Credit-huuhoa43-F97316?style=for-the-badge)](https://github.com/huuhoa44)
+[![Author](https://img.shields.io/badge/Credit-huuhoa43-F97316?style=for-the-badge)](https://github.com/huuhoa43)
 
-[**🇬🇧 English Documentation**](#english) • [**🇻🇳 Tài liệu Tiếng Việt**](#tiếng-việt) • [**📦 Download v1.1.0 (Releases)**](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest) • [**🎼 Add `.mid` Songs**](#en-adding-songs)
+[**🇬🇧 English Documentation**](#english) • [**🇻🇳 Tài liệu Tiếng Việt**](#tiếng-việt) • [**📦 Download v1.1.0 (Releases)**](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest) • [**🎼 Add `.mid` Songs**](#en-adding-songs)
 
 </div>
 
@@ -31,9 +31,9 @@
 ## 📦 Quick Download — [Releases] (No Python Required)
 
 > [!TIP]
-> **Direct Download:** Grab the pre-built Windows package from **[GitHub Releases (Latest — v1.1.0)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)**. You do **not** need Python or VS Code to run the EXE.
+> **Direct Download:** Grab the pre-built Windows package from **[GitHub Releases (Latest — v1.1.0)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)**. You do **not** need Python or VS Code to run the EXE.
 
-1. Go to **[Releases](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)** (also linked on the right sidebar of this GitHub repository).
+1. Go to **[Releases](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)** (also linked on the right sidebar of this GitHub repository).
 2. Under **Assets**, download **`DeltaForceHarmonica-v1.1.0-Windows.zip`**.
 3. **Extract** the entire folder to your PC (e.g., `Desktop\DeltaForceHarmonica`).
 4. Double-click **`DeltaForceHarmonica.exe`** — it is built with `--uac-admin`, so Windows will automatically prompt for **Administrator** access (required so inputs reach *Delta Force*).
@@ -58,7 +58,7 @@ python DeltaForceHarmonica.py
 
 | File / Directory | Target User | Specific Purpose |
 | :--- | :--- | :--- |
-| **[Releases (.zip / .exe)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)** | **Players** | Ready-to-run Windows package (`DeltaForceHarmonica.exe` + `config.json`) — extract and play immediately. |
+| **[Releases (.zip / .exe)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)** | **Players** | Ready-to-run Windows package (`DeltaForceHarmonica.exe` + `config.json`) — extract and play immediately. |
 | `config.json` | **Players** | Stores your song playlist, `F6`–`F9` hotkeys, playback speed, safety flags, and note/mouse mappings. |
 | `PROMPT_AI_THEM_BAI_HAT.txt` | **Players** | Bilingual (EN/VI) AI prompt containing the exact 38-semitone pitch table to convert sheet music/audio into JSON. |
 | `DeltaForceHarmonica.py` | **Developers** | Complete single-file Python source: zero-drift scheduler, Alt-Tab focus lock, and stdlib `.mid` importer. |
@@ -170,7 +170,7 @@ python DeltaForceHarmonica.py
 - **Repeated fast notes merge together on low FPS:**
   - Lower `settings.speed_multiplier` slightly (e.g. `0.95`) or ensure the game runs at stable frame rates (`>= 45 FPS`).
 - **Windows SmartScreen warning when opening the EXE:**
-  - Unsigned PyInstaller executables commonly trigger SmartScreen on first launch (*More info → Run anyway* only if downloaded from this repository's official **[Releases](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases)**; alternatively inspect and run `DeltaForceHarmonica.py` directly with Python). Never disable Windows Defender arbitrarily.
+  - Unsigned PyInstaller executables commonly trigger SmartScreen on first launch (*More info → Run anyway* only if downloaded from this repository's official **[Releases](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases)**; alternatively inspect and run `DeltaForceHarmonica.py` directly with Python). Never disable Windows Defender arbitrarily.
 
 ---
 
@@ -203,9 +203,9 @@ python DeltaForceHarmonica.py
 ## 📦 Tải bản chạy ngay tại [Releases] (Không cần cài Python)
 
 > [!TIP]
-> **Tải trực tiếp bản đóng gói sẵn:** Vào **[GitHub Releases (Bản mới nhất — v1.1.0)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)**. Chạy file `.exe` **không** cần cài Python hay VS Code.
+> **Tải trực tiếp bản đóng gói sẵn:** Vào **[GitHub Releases (Bản mới nhất — v1.1.0)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)**. Chạy file `.exe` **không** cần cài Python hay VS Code.
 
-1. Mở trang **[Releases](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)** (hoặc bấm mục **Releases** ở cột phải trang GitHub này).
+1. Mở trang **[Releases](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)** (hoặc bấm mục **Releases** ở cột phải trang GitHub này).
 2. Ở phần **Assets**, tải file **`DeltaForceHarmonica-v1.1.0-Windows.zip`**.
 3. **Giải nén** toàn bộ thư mục ra máy (ví dụ `Desktop\DeltaForceHarmonica`).
 4. Mở **`DeltaForceHarmonica.exe`** — file đã tích hợp sẵn `--uac-admin` nên Windows sẽ tự hiện bảng xin quyền **Administrator** (bắt buộc để game nhận được phím giả lập).
@@ -230,7 +230,7 @@ python DeltaForceHarmonica.py
 
 | Tên file / Thư mục | Dành cho ai | Chức năng cụ thể |
 | :--- | :--- | :--- |
-| **[Releases (.zip / .exe)](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases/latest)** | **Người chơi** | Gói chạy sẵn trên Windows (`DeltaForceHarmonica.exe` + `config.json`), giải nén là dùng ngay. |
+| **[Releases (.zip / .exe)](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases/latest)** | **Người chơi** | Gói chạy sẵn trên Windows (`DeltaForceHarmonica.exe` + `config.json`), giải nén là dùng ngay. |
 | `config.json` | **Người chơi** | Lưu danh sách bài nhạc, phím tắt `F6`–`F9`, tốc độ phát, cờ bảo vệ Alt-Tab và sơ đồ phím/chuột. |
 | `PROMPT_AI_THEM_BAI_HAT.txt` | **Người chơi** | Prompt song ngữ (Anh/Việt) kèm bảng 38 bán âm để nhờ ChatGPT/Gemini/Claude chuyển sheet/nhạc sang JSON. |
 | `DeltaForceHarmonica.py` | **Người sửa code** | Toàn bộ mã nguồn gọn trong 1 file: bộ đếm nhịp MIDI, khóa bảo vệ Alt-Tab và bộ đọc `.mid` trực tiếp. |
@@ -328,13 +328,13 @@ Kèn Harmonica trong *Delta Force* ánh xạ 8 bậc âm giai Đô trưởng (`1
 - **Báo lỗi `config.json`:**
   - Cửa sổ console sẽ giữ nguyên trên màn hình và chỉ rõ **dòng/cột** bị sai cú pháp JSON hoặc **tên bài + số thứ tự event** bị sai nốt. Bạn chỉ cần sửa lại đúng vị trí đó, hoặc xóa file `config.json` bị hỏng đi để bot tự tạo lại file mặc định chuẩn.
 - **Cảnh báo Windows SmartScreen khi mở file EXE:**
-  - Các file `.exe` đóng gói bằng PyInstaller không mua chữ ký số thương mại thường hiện bảng xanh SmartScreen trong lần đầu mở (*More info → Run anyway* chỉ khi bạn tải từ đúng trang **[Releases](https://github.com/huuhoa44/Delta-Force-Harmonica-Auto-Player/releases)** chính thức của dự án; hoặc bạn có thể mở trực tiếp mã nguồn `DeltaForceHarmonica.py` bằng Python). Không tắt Windows Defender một cách tùy tiện.
+  - Các file `.exe` đóng gói bằng PyInstaller không mua chữ ký số thương mại thường hiện bảng xanh SmartScreen trong lần đầu mở (*More info → Run anyway* chỉ khi bạn tải từ đúng trang **[Releases](https://github.com/huuhoa43/Delta-Force-Harmonica-Auto-Player/releases)** chính thức của dự án; hoặc bạn có thể mở trực tiếp mã nguồn `DeltaForceHarmonica.py` bằng Python). Không tắt Windows Defender một cách tùy tiện.
 
 ---
 
 <div align="center">
 
-**Created and arranged by [huuhoa43](https://github.com/huuhoa44)**  
+**Created and arranged by [huuhoa43](https://github.com/huuhoa43)**  
 *This is a fan-made tool and is not affiliated with, sponsored by, or endorsed by Delta Force.*
 
 </div>
