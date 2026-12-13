@@ -6,6 +6,7 @@ Only the latest release is actively supported with fixes and updates.
 
 | Version | Supported |
 | ------- | --------- |
+| `2.1.x` | :white_check_mark: |
 | `1.1.x` | :white_check_mark: |
 | `< 1.1` | :x: |
 
@@ -27,6 +28,7 @@ Chỉ phiên bản phát hành mới nhất mới được cập nhật và hỗ
 
 | Phiên bản | Hỗ trợ |
 | --------- | ------ |
+| `2.1.x` | :white_check_mark: |
 | `1.1.x` | :white_check_mark: |
 | `< 1.1` | :x: |
 
