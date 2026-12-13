@@ -180,35 +180,21 @@ impl Default for AppConfig {
 }
 
 impl AppConfig {
+    /// Luôn đặt config.json ngay cạnh file .exe để người dùng tải về đâu là tự tạo ngay tại đó
     pub fn find_config_path() -> PathBuf {
-        if let Ok(exe) = std::env::current_exe() {
-            if let Some(dir) = exe.parent() {
-                let p = dir.join("config.json");
-                if p.exists() {
-                    return p;
-                }
-            }
-        }
-        let cwd = PathBuf::from("config.json");
-        if cwd.exists() {
-            return cwd;
-        }
-        let parent = PathBuf::from("../config.json");
-        if parent.exists() {
-            return parent;
-        }
         if let Ok(exe) = std::env::current_exe() {
             if let Some(dir) = exe.parent() {
                 return dir.join("config.json");
             }
         }
-        cwd
+        PathBuf::from("config.json")
     }
 
-    /// Nếu chưa có config.json thì tự tạo file mặc định chứa sẵn 3 bài hát gốc rồi nạp lên.
+    /// Nếu chưa có config.json cạnh .exe thì tự tạo file mặc định chứa sẵn 4 bài hát (gồm cả Rush E) rồi nạp lên.
     pub fn load_or_create(path: &Path) -> Result<(Self, bool), String> {
         if !path.exists() {
-            let _ = fs::write(path, EMBEDDED_DEFAULT_CONFIG);
+            fs::write(path, EMBEDDED_DEFAULT_CONFIG)
+                .map_err(|e| format!("Không tạo được {}: {e}", path.display()))?;
             let cfg = Self::load(path)?;
             return Ok((cfg, true));
         }
