@@ -1,0 +1,4 @@
+# Đảm bảo thanh Languages trên GitHub hiển thị chuẩn Rust
+config.json linguist-generated=true
+rust_v1_2/Cargo.lock linguist-generated=true
+rust_v1_2/assets/* binary
