@@ -25,6 +25,10 @@
 <a id="english"></a>
 ## 🇬🇧 English
 
+<p align="center">
+  <img src="docs/preview_en.jpg" alt="Delta Force Harmonica v2.1 — English UI &amp; Mini HUD" width="820"/>
+</p>
+
 > **TL;DR (Key Summary)**
 > - **Zero dependencies**: Single `3.7 MB` `.exe` built in **Rust** — no Python, no Rust, no installer needed.
 > - **Auto-Admin + Auto-Config**: Automatically requests Admin privileges for *Delta Force* and generates `config.json` with 4 built-in songs (*Chuot Xin An*, *TAKEDISKRUSH*, *BÀI CA ĐAU KHỔ CỦA KẺ CÔ ĐƠN*, **Rush E**) if missing.
@@ -53,6 +57,10 @@
 
 <a id="tiếng-việt"></a>
 ## 🇻🇳 Tiếng Việt
+
+<p align="center">
+  <img src="docs/preview_vi.jpg" alt="Delta Force Harmonica v2.1 — Giao diện Tiếng Việt" width="820"/>
+</p>
 
 > **Tóm tắt nhanh những điều quan trọng**
 > - **Siêu nhẹ, chạy ngay**: 1 file `.exe` duy nhất (**3.7 MB**, viết bằng **Rust**) — không cần cài Python, Rust hay VS Code.
